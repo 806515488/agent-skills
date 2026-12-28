@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE 资料归档"
+  short_description: "按原始资料整理会议纪要和业务文件，保留出处，核对版本差异"
+  default_prompt: "用 $fde-workspace 整理我提供的项目资料，保留出处，只记录有依据的内容。"
